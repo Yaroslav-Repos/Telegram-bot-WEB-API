@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+*.vsidx
+*.example
+*.pyproj
+/Weather-bot/seed_data.py
+/Weather-bot/test_geocoder.py
+/.vs/Weather-bot.slnx/v18
+*.slnx
